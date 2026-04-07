@@ -1,0 +1,382 @@
+
+
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/descarga.py
+Usuario: cajyn.2024@gmail.com
+✅ Token obtenido correctamente
+Token (primeros 50 chars): eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6IC...
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/descarga.py
+🔐 Obteniendo token...
+✅ Conectado a Copernicus
+
+🔍 Buscando productos Sentinel-5P...
+
+
+📍 Cerro_de_Pasco — SO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__SO2____20240601T171616_20240601T185746_34381_03_020601_20240608T084528.nc | 2024-06-01
+   → S5P_OFFL_L2__SO2____20240602T183845_20240602T202015_34396_03_020601_20240609T034823.nc | 2024-06-02
+   → S5P_OFFL_L2__SO2____20240603T181943_20240603T200113_34410_03_020601_20240610T055259.nc | 2024-06-03
+   → S5P_OFFL_L2__SO2____20240604T180041_20240604T194211_34424_03_020601_20240610T223836.nc | 2024-06-04
+   → S5P_OFFL_L2__SO2____20240605T174139_20240605T192309_34438_03_020601_20240611T140725.nc | 2024-06-05
+
+📍 Cerro_de_Pasco — NO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__NO2____20240601T171616_20240601T185746_34381_03_020600_20240608T023740.nc | 2024-06-01
+   → S5P_OFFL_L2__NO2____20240602T183845_20240602T202015_34396_03_020600_20240608T214208.nc | 2024-06-02
+   → S5P_OFFL_L2__NO2____20240603T181943_20240603T200113_34410_03_020600_20240609T232518.nc | 2024-06-03
+   → S5P_OFFL_L2__NO2____20240604T180041_20240604T194211_34424_03_020600_20240610T155049.nc | 2024-06-04
+   → S5P_OFFL_L2__NO2____20240605T174139_20240605T192309_34438_03_020600_20240611T052757.nc | 2024-06-05
+
+📍 Toquepala — SO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__SO2____20240601T171616_20240601T185746_34381_03_020601_20240608T084528.nc | 2024-06-01
+   → S5P_OFFL_L2__SO2____20240602T165715_20240602T183845_34395_03_020601_20240608T154134.nc | 2024-06-02
+   → S5P_OFFL_L2__SO2____20240603T181943_20240603T200113_34410_03_020601_20240610T055259.nc | 2024-06-03
+   → S5P_OFFL_L2__SO2____20240604T180041_20240604T194211_34424_03_020601_20240610T223836.nc | 2024-06-04
+   → S5P_OFFL_L2__SO2____20240605T174139_20240605T192309_34438_03_020601_20240611T140725.nc | 2024-06-05
+
+📍 Toquepala — NO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__NO2____20240601T171616_20240601T185746_34381_03_020600_20240608T023740.nc | 2024-06-01
+   → S5P_OFFL_L2__NO2____20240602T165715_20240602T183845_34395_03_020600_20240608T093416.nc | 2024-06-02
+   → S5P_OFFL_L2__NO2____20240603T181943_20240603T200113_34410_03_020600_20240609T232518.nc | 2024-06-03
+   → S5P_OFFL_L2__NO2____20240604T180041_20240604T194211_34424_03_020600_20240610T155049.nc | 2024-06-04
+   → S5P_OFFL_L2__NO2____20240605T174139_20240605T192309_34438_03_020600_20240611T052757.nc | 2024-06-05
+
+📍 Las_Bambas — SO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__SO2____20240601T171616_20240601T185746_34381_03_020601_20240608T084528.nc | 2024-06-01
+   → S5P_OFFL_L2__SO2____20240602T165715_20240602T183845_34395_03_020601_20240608T154134.nc | 2024-06-02
+   → S5P_OFFL_L2__SO2____20240602T183845_20240602T202015_34396_03_020601_20240609T034823.nc | 2024-06-02
+   → S5P_OFFL_L2__SO2____20240603T181943_20240603T200113_34410_03_020601_20240610T055259.nc | 2024-06-03
+   → S5P_OFFL_L2__SO2____20240604T180041_20240604T194211_34424_03_020601_20240610T223836.nc | 2024-06-04
+
+📍 Las_Bambas — NO2
+   Productos encontrados: 5
+   → S5P_OFFL_L2__NO2____20240601T171616_20240601T185746_34381_03_020600_20240608T023740.nc | 2024-06-01
+   → S5P_OFFL_L2__NO2____20240602T165715_20240602T183845_34395_03_020600_20240608T093416.nc | 2024-06-02
+   → S5P_OFFL_L2__NO2____20240602T183845_20240602T202015_34396_03_020600_20240608T214208.nc | 2024-06-02
+   → S5P_OFFL_L2__NO2____20240603T181943_20240603T200113_34410_03_020600_20240609T232518.nc | 2024-06-03
+   → S5P_OFFL_L2__NO2____20240604T180041_20240604T194211_34424_03_020600_20240610T155049.nc | 2024-06-04
+
+✅ Búsqueda completada.
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+
+🔍 Buscando producto: Cerro_de_Pasco — SO2
+   Descargando S5P_OFFL_L2__SO2____20240622T172302_20240622T190432_34679_03_020601_20240624T150900.nc...
+   ✅ Descargado
+
+📊 Procesando Cerro_de_Pasco — SO2...
+   ⚠️ Sin datos válidos para esta zona en este archivo.
+
+🔍 Buscando producto: Cerro_de_Pasco — NO2
+   Descargando S5P_OFFL_L2__NO2____20240629T183248_20240629T201418_34779_03_020600_20240701T104541.nc...
+   ✅ Descargado
+
+📊 Procesando Cerro_de_Pasco — NO2...
+   Promedio NO2: 1.7536 µmol/m²
+   Máximo  NO2: 18.3139 µmol/m²
+   Píxeles válidos: 77
+   📈 Gráfico guardado: outputs/Cerro_de_Pasco_NO2_2024_06.png
+
+🔍 Buscando producto: Toquepala — SO2
+   Descargando S5P_OFFL_L2__SO2____20240624T182629_20240624T200759_34708_03_020601_20240626T162551.nc...
+   ✅ Descargado
+
+📊 Procesando Toquepala — SO2...
+   Promedio SO2: 0.1635 mmol/m²
+   Máximo  SO2: 1.2755 mmol/m²
+   Píxeles válidos: 43
+   📈 Gráfico guardado: outputs/Toquepala_SO2_2024_06.png
+
+🔍 Buscando producto: Toquepala — NO2
+   Ya existe: S5P_OFFL_L2__NO2____20240629T183248_20240629T201418_34779_03_020600_20240701T104541.nc
+
+📊 Procesando Toquepala — NO2...
+   Promedio NO2: 26.9737 µmol/m²
+   Máximo  NO2: 64.2470 µmol/m²
+   Píxeles válidos: 68
+   📈 Gráfico guardado: outputs/Toquepala_NO2_2024_06.png
+
+🔍 Buscando producto: Las_Bambas — SO2
+   Píxeles válidos: 43
+   📈 Gráfico guardado: outputs/Toquepala_SO2_2024_06.png
+
+🔍 Buscando producto: Toquepala — NO2
+   Ya existe: S5P_OFFL_L2__NO2____20240629T183248_20240629T201418_34779_03_020600_20240701T104541.nc
+
+📊 Procesando Toquepala — NO2...
+   Promedio NO2: 26.9737 µmol/m²
+   Máximo  NO2: 64.2470 µmol/m²
+   Píxeles válidos: 68
+   📈 Gráfico guardado: outputs/Toquepala_NO2_2024_06.png
+
+🔍 Buscando producto: Las_Bambas — SO2
+
+🔍 Buscando producto: Toquepala — NO2
+   Ya existe: S5P_OFFL_L2__NO2____20240629T183248_20240629T201418_34779_03_020600_20240701T104541.nc
+
+📊 Procesando Toquepala — NO2...
+   Promedio NO2: 26.9737 µmol/m²
+   Máximo  NO2: 64.2470 µmol/m²
+   Píxeles válidos: 68
+   📈 Gráfico guardado: outputs/Toquepala_NO2_2024_06.png
+
+🔍 Buscando producto: Las_Bambas — SO2
+   Descargando S5P_OFFL_L2__SO2____20240628T171021_20240628T185151_34764_03_020601_20240630T155733.nc...
+   ✅ Descargado
+
+📊 Procesando Las_Bambas — SO2...
+   Promedio SO2: 0.1817 mmol/m²
+   Descargando S5P_OFFL_L2__SO2____20240628T171021_20240628T185151_34764_03_020601_20240630T155733.nc...
+   ✅ Descargado
+
+📊 Procesando Las_Bambas — SO2...
+   Promedio SO2: 0.1817 mmol/m²
+📊 Procesando Las_Bambas — SO2...
+   Promedio SO2: 0.1817 mmol/m²
+   Máximo  SO2: 1.2599 mmol/m²
+   Máximo  SO2: 1.2599 mmol/m²
+   Píxeles válidos: 70
+   Píxeles válidos: 70
+   📈 Gráfico guardado: outputs/Las_Bambas_SO2_2024_06.png
+
+🔍 Buscando producto: Las_Bambas — NO2
+🔍 Buscando producto: Las_Bambas — NO2
+   Ya existe: S5P_OFFL_L2__NO2____20240629T183248_20240629T201418_34779_03_020600_20240701T104541.nc
+
+📊 Procesando Las_Bambas — NO2...
+   Promedio NO2: 0.9307 µmol/m²
+   Máximo  NO2: 14.6442 µmol/m²
+   Píxeles válidos: 67
+   📈 Gráfico guardado: outputs/Las_Bambas_NO2_2024_06.png
+
+✅ Proceso completo. Revisa la carpeta outputs/
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+
+
+
+
+=======================================================
+=======================================================
+📍 Cerro_de_Pasco — SO2
+=======================================================
+=======================================================
+   Productos encontrados: 10
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__SO2____20240601T171616_20240601T185746_34381_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240601T171616_20240601T185746_34381_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240602T183845_20240602T202015_34396_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240602T183845_20240602T202015_34396_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240603T181943_20240603T200113_34410_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240603T181943_20240603T200113_34410_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240604T180041_20240604T194211_34424_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240604T180041_20240604T194211_34424_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240605T174139_20240605T192309_34438_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240606T172240_20240606T190410_34452_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240607T184510_20240607T202640_34467_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240608T182611_20240608T200741_34481_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+Traceback (most recent call last):
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\src\procesar.py", line 158, in <module>
+   ⬇️  S5P_OFFL_L2__SO2____20240608T182611_20240608T200741_34481_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+Traceback (most recent call last):
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\src\procesar.py", line 158, in <module>
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+Traceback (most recent call last):
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\src\procesar.py", line 158, in <module>
+Traceback (most recent call last):
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\src\procesar.py", line 158, in <module>
+    ruta = descargar_archivo(p["Id"], p["Name"], token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\src\procesar.py", line 62, in descargar_archivo
+    r.raise_for_status()
+  File "C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru\venv\Lib\site-packages\requests\models.py", line 1028, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://download.dataspace.copernicus.eu/odata/v1/Products(7fb6889d-34fd-4b05-83ee-2f6f1f8dd705)/$value
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://download.dataspace.copernicus.eu/odata/v1/Products(7fb6889d-34fd-4b05-83ee-2f6f1f8dd705)/$value
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+
+=======================================================
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://download.dataspace.copernicus.eu/odata/v1/Products(7fb6889d-34fd-4b05-83ee-2f6f1f8dd705)/$value
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://download.dataspace.copernicus.eu/odata/v1/Products(7fb6889d-34fd-4b05-83ee-2f6f1f8dd705)/$value
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+d-4b05-83ee-2f6f1f8dd705)/$value
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru> python src/procesar.py
+🔐 Obteniendo token...
+✅ Conectado
+
+🔐 Obteniendo token...
+✅ Conectado
+
+
+
+
+=======================================================
+
+=======================================================
+📍 Cerro_de_Pasco — SO2
+=======================================================
+📍 Cerro_de_Pasco — SO2
+=======================================================
+📍 Cerro_de_Pasco — SO2
+=======================================================
+   Productos encontrados: 10
+=======================================================
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240610T174811_20240610T192941_34509_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240609T180711_20240609T194841_34495_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240610T174811_20240610T192941_34509_03...
+   Píxeles totales válidos : 601
+   ⬇️  S5P_OFFL_L2__SO2____20240610T174811_20240610T192941_34509_03...
+   Píxeles totales válidos : 601
+   Promedio SO2           : 0.4487 mmol/m²
+   Máximo  SO2            : 2.2199 mmol/m²
+   📈 Guardado: outputs/Cerro_de_Pasco_SO2_acumulado.png
+
+=======================================================
+📍 Cerro_de_Pasco — NO2
+=======================================================
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__NO2____20240601T171616_20240601T185746_34381_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240602T183845_20240602T202015_34396_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240603T181943_20240603T200113_34410_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240604T180041_20240604T194211_34424_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240605T174139_20240605T192309_34438_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240606T172240_20240606T190410_34452_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240607T184510_20240607T202640_34467_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240608T182611_20240608T200741_34481_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240608T182611_20240608T200741_34481_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240609T180711_20240609T194841_34495_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240610T174811_20240610T192941_34509_03...
+   Píxeles totales válidos : 820
+   Promedio NO2           : 7.8207 µmol/m²
+   Máximo  NO2            : 30.2599 µmol/m²
+   📈 Guardado: outputs/Cerro_de_Pasco_NO2_acumulado.png
+
+=======================================================
+📍 Toquepala — SO2
+=======================================================
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__SO2____20240602T165715_20240602T183845_34395_03...
+   ⬇️  S5P_OFFL_L2__SO2____20240607T170340_20240607T184510_34466_03...
+   Píxeles totales válidos : 591
+   Promedio SO2           : 0.5276 mmol/m²
+   Máximo  SO2            : 2.3103 mmol/m²
+   📈 Guardado: outputs/Toquepala_SO2_acumulado.png
+
+=======================================================
+📍 Toquepala — NO2
+=======================================================
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__NO2____20240602T165715_20240602T183845_34395_03...
+   Productos encontrados: 10
+   ⬇️  S5P_OFFL_L2__NO2____20240602T165715_20240602T183845_34395_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240602T165715_20240602T183845_34395_03...
+   ⬇️  S5P_OFFL_L2__NO2____20240607T170340_20240607T184510_34466_03...
+   Píxeles totales válidos : 839
+   Píxeles totales válidos : 839
+   Promedio NO2           : 41.8485 µmol/m²
+   Promedio NO2           : 41.8485 µmol/m²
+   Máximo  NO2            : 183.3446 µmol/m²
+   Máximo  NO2            : 183.3446 µmol/m²
+   📈 Guardado: outputs/Toquepala_NO2_acumulado.png
+   📈 Guardado: outputs/Toquepala_NO2_acumulado.png
+
+
+=======================================================
+=======================================================
+📍 Las_Bambas — SO2
+=======================================================
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Máximo  SO2            : 3.3003 mmol/m²
+   📈 Guardado: outputs/Las_Bambas_SO2_acumulado.png
+
+=======================================================
+📍 Las_Bambas — NO2
+=======================================================
+   Productos encontrados: 10
+   Píxeles totales válidos : 986
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Máximo  SO2            : 3.3003 mmol/m²
+   📈 Guardado: outputs/Las_Bambas_SO2_acumulado.png
+
+=======================================================
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Máximo  SO2            : 3.3003 mmol/m²
+   📈 Guardado: outputs/Las_Bambas_SO2_acumulado.png
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Máximo  SO2            : 3.3003 mmol/m²
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Productos encontrados: 10
+   Productos encontrados: 10
+   Píxeles totales válidos : 676
+   Promedio SO2           : 0.4972 mmol/m²
+   Máximo  SO2            : 3.3003 mmol/m²
+   📈 Guardado: outputs/Las_Bambas_SO2_acumulado.png
+
+=======================================================
+📍 Las_Bambas — NO2
+=======================================================
+   Productos encontrados: 10
+   Píxeles totales válidos : 986
+   Promedio NO2           : 13.5069 µmol/m²
+   Máximo  NO2            : 82.3464 µmol/m²
+   📈 Guardado: outputs/Las_Bambas_NO2_acumulado.png
+
+✅ Todo listo. Revisa outputs/
+(venv) PS C:\Users\DESOFTWARE\Taylor\Proyectos astro\proyecto 1\sentinel5p-mining-peru>
+
+
+
+
+
+
+
+
+
+
+
+
+
